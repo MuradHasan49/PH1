@@ -9,7 +9,6 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /* background-color: aqua; */
     padding: 16px 0;
 }
 
@@ -25,7 +24,6 @@ nav {
 }
 .nav-item ul li a:hover{
     color:#30B868;
-    /* text-decoration: underline; */
 }
 
 .nav-item ul {
@@ -55,7 +53,6 @@ nav {
 
 .banner-text {
     margin: 0 120px;
-    /* text-align: center; */
     display: flex;
     flex-direction: column;
     justify-content: center;
